@@ -1,0 +1,50 @@
+--- Iniciando migração (MODO DRY RUN: True) ---
+[1/3] Coletando dados do Google Sheets...
+   - 44 entradas carregadas da planilha.
+[2/3] Buscando tarefas no Supabase com URLs legadas...
+   - 105 tarefas encontradas para análise.
+[3/3] Cruzando dados e realizando updates...
+[DRY RUN] Atualizaria '[009_2026]Manutenção_Colégio Municipal Gustavo Campos da Silveira' (ID: 6250732c-33ce-4c4e-b9c0-186266de7d08) -> https://docs.google.com/document/d/15n2H4-g3xi6zbTg5h6W0e70RQIwP5EgP/edit?usp=drivesdk&ouid=108518106200736933568&rtpof=true&sd=true
+[DRY RUN] Atualizaria '[005_2026]Solicitação de equipamento_Creche Municipal Nair Aguiar da Silva' (ID: c2479426-0ac8-4939-bfc3-542c98c18c5d) -> https://drive.google.com/file/d/14LRNpWQ5iWYOVy8d21xADbt3-pfH4TE6/view?usp=drivesdk
+[DRY RUN] Atualizaria '[055_2026]solicitação de equipamento_Escola Municipal Orgé Ferreira dos Santos' (ID: 12a745bc-e5d8-4da6-89de-0f593cd5cc5a) -> https://drive.google.com/file/d/1TY7eTFKyjTvU_9DDJ-7C2FIPzvBkMePV/view?usp=drivesdk
+[DRY RUN] Atualizaria '[13_2026]solicitação de equipamento_Casa Creche Odete Guimarães Santana' (ID: 62333116-b8c9-42ba-b57c-985eca4edb23) -> https://drive.google.com/file/d/1fL9VMrsdzaHMw0wxB5H0TOdrWAgplATN/view?usp=drivesdk
+[DRY RUN] Atualizaria '[08_2026]solicitação de equipamento_Creche Municipal Domiciana Monteiro dos Santos' (ID: 4b29d4d9-44ee-400e-b1ce-3473bc0660bb) -> https://docs.google.com/document/d/17Hd_-JHAVSYF0cIgmfmGANxLlNTP4NSq/edit?usp=drivesdk&ouid=108518106200736933568&rtpof=true&sd=true
+[DRY RUN] Atualizaria '[58_2026]Solicitação de equipamento_Escola Municipal Sebastiana de Oliveira Bravo' (ID: 1f022502-7999-44b7-86ef-97634cc7ff96) -> https://drive.google.com/file/d/193Xu8oK7WaiNRlG0e8wUmj46mvqZxHgR/view?usp=drivesdk
+[DRY RUN] Atualizaria '[011_2026]Manutenção_Centro Municipal de Educação Padre Manuel' (ID: 730df894-c9b6-4b8f-8fca-6e98da177f43) -> https://drive.google.com/file/d/1616nuPB5QF9nlsTWMnUqoXmrU08Dspx_/view?usp=drivesdk
+[DRY RUN] Atualizaria '[19_2026]solicitação de equipamento_E. M. Edilson Vignoli de Marins' (ID: dc0471ee-304e-4577-9c45-ea239c9a9b21) -> https://drive.google.com/file/d/18dOsqAoZUzsx4J86Z1gDk12sQGPsVuTn/view?usp=drivesdk
+[DRY RUN] Atualizaria '[41_2026]Manutenção_Centro Municipal de Educação Jurandir da Silva Melo' (ID: 6a5e4def-3929-4eae-a1b7-fdbf9166eb98) -> https://drive.google.com/file/d/1E6r3pDWwUjen-gsjQEJ-BPVxgLbg5wfv/view?usp=drivesdk
+[DRY RUN] Atualizaria '[16_2026]solicitação de equipamento_ESCOLA MUNICIPAL LUCIO NUNES' (ID: 862218a0-3e75-41ff-bd63-356c195e6ba7) -> https://docs.google.com/document/d/15fO3JmR3lG2XM_O-sUF4JDgFp_5pJ_tH/edit?usp=drivesdk&ouid=108518106200736933568&rtpof=true&sd=true
+[DRY RUN] Atualizaria '[03_2026]Solicitação de equipamento_Casa Creche Sônia Mendonça de Oliveira' (ID: 6ae58275-2982-4314-95e8-8bcb33a64cf9) -> https://drive.google.com/file/d/1tPMt0xCy_jG7XSSbaofzbolsXSvHQdUG/view?usp=drivesdk
+[DRY RUN] Atualizaria '[02_2026]solicitação de equipamento_CRECHE MUNICIPAL ORMINDA DA ROSA NUNES' (ID: 77e7b6b4-2ab9-416e-99da-8b3683f2cdec) -> https://drive.google.com/file/d/1C6j2RnGD6b5ZMAG4TaTCC2aHvfWDeEfB/view?usp=drivesdk
+[DRY RUN] Atualizaria '[08_2026]solicitação de equipamento_COMPLEXO MUNICIPAL DE EDUCAÇÃO INTEGRAL JOSÉ PEREIRA DOS SANTOS FILHO' (ID: f30e94ea-a2a2-4282-a9c8-02834bbab50d) -> https://drive.google.com/file/d/1t2kWicSuV36ZTTkwCjA9sy-MgODHF31I/view?usp=drivesdk
+[DRY RUN] Atualizaria '[02_2026]solicitação de equipamento_Creche Municipal Osvaldo da Silva Lima' (ID: 4b3da329-ed56-45bc-9506-26cec3646d5a) -> https://drive.google.com/file/d/10cljjk04ZnvEXLgHEbN6Pou9ko6LilNZ/view?usp=drivesdk
+[DRY RUN] Atualizaria '[CI_2026]Solicitação de serviço_Departamento de Almoxarifado e Patrimônio da Educação - SMECICT' (ID: 464bd549-3888-4469-925b-f8503c45a7de) -> https://drive.google.com/file/d/1Fz8uPTiCQVtP3clZGX8E6-wWkMOV4cuV/view?usp=drivesdk
+[DRY RUN] Atualizaria '[01_2026]Solicitação de equipamento_Casa Creche Sônia Mendonça de Oliveira' (ID: 2bdaa4a4-a5a9-4340-b869-5b85fa802d17) -> https://drive.google.com/file/d/1KICsu81r5XDCPf24gZehJOY6JyyYfR5V/view?usp=drivesdk
+[DRY RUN] Atualizaria '[09_2026]solicitação de equipamento_CRECHE MUNICIPAL MARIA ROSA DOS SANTOS' (ID: b62356d0-0453-4583-a3a6-20356dde4498) -> https://drive.google.com/file/d/1h3XmJa8sNtfbRXtjgO-fF8kZGHWR-Ff_/view?usp=drivesdk
+[DRY RUN] Atualizaria '[001_2026]Manutenção_Casa Creche Sônia Mendonça de Oliveira' (ID: dadf0982-a4b3-4299-b2e4-33415d39652f) -> https://drive.google.com/file/d/1i97DNKu490d_xpHtunOpY-Amg5av9fUJ/view?usp=drivesdk
+[DRY RUN] Atualizaria '[04_2026]solicitação de equipamento_ESCOLA MUNICIPALIZADA TIA IONE PEREIRA ROIZ' (ID: e3852ec7-ecef-4966-9972-9262d6a43919) -> https://drive.google.com/file/d/1iGh4BZN18ZDDQ40eTzUbiXrSoXWPsw50/view?usp=drivesdk
+[DRY RUN] Atualizaria '[015_2026]solicitação de equipamento_Escola Municipalizada Elcira de Oliveira Coutinho' (ID: c057e2c1-cb11-4ac2-af0e-abc68f94b6d9) -> https://drive.google.com/file/d/14Db8DUcMau1ZUiV-NMBhzI397JHjhNnl/view?usp=drivesdk
+[DRY RUN] Atualizaria '[30_2026]solicitação de equipamento_Escola Municipal Jardim Ipitangas' (ID: 2f283f51-bf83-4a40-8bd7-de69525a178d) -> https://drive.google.com/file/d/1pj1vaESq7b0cUJm26snk7QjMuBBPBIr_/view?usp=drivesdk
+[DRY RUN] Atualizaria '[004_2025]solicitação de equipamento_Secretaria Municipal de Educação, Cultura, Inclusão, Ciências e Tecnologia' (ID: 9c293735-7211-4fef-bafc-2b5d3adaed16) -> https://drive.google.com/file/d/1tGwVH7FCLkZiVNUKuriAbCcEhUvsdumF/view?usp=drivesdk
+[DRY RUN] Atualizaria '[01_2026]Manutenção_Conselho Municipal de Educação de Saquarema' (ID: b2de3731-62c6-4406-945e-518d4089dd76) -> https://drive.google.com/file/d/1OHAFEH5cCK4NIdZ4ZrE7v_ejgJy10BQj/view?usp=drivesdk
+[DRY RUN] Atualizaria '[12_2026]solicitação de equipamento_Creche Municipal Victória Azeredo da Silva' (ID: f7c24b8f-fe98-4814-8be0-83ef6cee85a4) -> https://drive.google.com/file/d/1TH31bRa31t6qD4zLQllKf3CYb1AfbTlK/view?usp=drivesdk
+[DRY RUN] Atualizaria '[11_2026]retirada de equipamento_Creche Municipal Domiciana Monteiro dos Santos' (ID: ceee2c6e-6e75-498a-8d65-25565d474810) -> https://docs.google.com/document/d/1-fIX-BBIkw2LASeKGB4pUfmg51cQ4hFu/edit?usp=drivesdk&ouid=108518106200736933568&rtpof=true&sd=true
+[DRY RUN] Atualizaria '[18_2026]solicitação de equipamento_Escola Municipal Jardim Ipitangas' (ID: b9986572-165b-4644-ad92-b41654d38d8c) -> https://drive.google.com/file/d/1Jq0TQUIh9fvf0XcwNmGSNvwKp0ZbLh0H/view?usp=drivesdk
+[DRY RUN] Atualizaria '[10_2025]solicitação de equipamento_CRECHE MUNICIPAL ORMINDA DA ROSA NUNES' (ID: 9985ef2f-259e-4af8-8d92-c480aba3d22f) -> https://drive.google.com/file/d/1ArJpSTjuJ-hzO4g0MTJyV9V3BPcmpR2d/view?usp=drivesdk
+[DRY RUN] Atualizaria '[14_2026]Instalação de software_Centro de Capacitação Profissional Vinícius Vidal França - Polo Bacaxá' (ID: ab10a726-46ec-4ce7-bc90-918d57932a4c) -> https://drive.google.com/file/d/104wTqUrL0ArOo0TX1BK-CnwkMsKaRXfq/view?usp=drivesdk
+[DRY RUN] Atualizaria '[40_2026]solicitação de equipamento_Centro Municipal de Educação Jurandir da Silva Melo' (ID: 6bfdb147-8e0d-4e3b-99c8-86dcfddabef1) -> https://drive.google.com/file/d/1E8ukEWVqjq6_xciChePygsoz3c31MW04/view?usp=drivesdk
+[DRY RUN] Atualizaria '[022_2026]solicitação de equipamento_Centro Municipal de Educação Padre Manuel' (ID: ca47d94a-faf7-4c08-9aa1-99718bb7f922) -> https://drive.google.com/file/d/1UAWFuqQa-Oz_Id7mNKxutFBTetVUcs8i/view?usp=drivesdk
+[DRY RUN] Atualizaria '[017_2026]Instalação de software_Centro Municipal de Educação Infantil Maria Lucia Ramos dos Santos' (ID: 09d7d0d7-1e14-4571-a2b7-ce0f72ff6d83) -> https://docs.google.com/document/d/1-ClpghJsW63xYeOrJcLVBbx7le5YFQrQ/edit?usp=drivesdk&ouid=108518106200736933568&rtpof=true&sd=true
+[DRY RUN] Atualizaria '[05_2026]solicitação de equipamento_Creche Municipal Iracema Friguis de Souza' (ID: 18ebf480-6ebe-442d-b04b-3bb5d1de8c7e) -> https://drive.google.com/file/d/1nQrr-SWVMtthjz1hdM1uGka_uqxBGEsL/view?usp=drivesdk
+[DRY RUN] Atualizaria '[014_2026]solicitação de equipamento_Casa Creche Valdemira Macedo da Silva' (ID: 3990a103-4c8c-47ed-be9a-71720a91ea0b) -> https://drive.google.com/file/d/1pXrw_u0s1nJ6TxSMNwZrSgfFiH5j5POj/view?usp=drivesdk
+[DRY RUN] Atualizaria '[19_2026]Instalação de software_Centro de Capacitação Profissional Vinícius Vidal França - Polo Bacaxá' (ID: 474dbf4c-4c6d-4f23-9efe-a621982a2e5f) -> https://drive.google.com/file/d/1LlNMptKfEJB6ctAFG6tkGcOIk3wGX0zg/view?usp=drivesdk
+[DRY RUN] Atualizaria '[002_2026]solicitação de equipamento_Casa Creche Sônia Mendonça de Oliveira' (ID: 3a1f17da-e31c-4b42-baeb-55e49554c44c) -> https://drive.google.com/file/d/19UXa36pvNq4V-LTAfKCkdGn3WkTCAZBs/view?usp=drivesdk
+[DRY RUN] Atualizaria '[07_2026]Solicitação de equipamento; Manutenção_Casa Creche Daliataria Gomes dos Reis Nascimento' (ID: bd74c876-fba3-415e-86a4-8f149f1bf974) -> https://drive.google.com/file/d/1Vu4NnnCM9bWHw8ZeO0-9982suJkomECB/view?usp=drivesdk
+[DRY RUN] Atualizaria '[22_2026]solicitação de equipamento_Escola Municipal José Bandeira' (ID: f1c15ead-95dd-4468-b66b-cd7a2766ccd4) -> https://drive.google.com/file/d/1Gem1rKRDdnMd6fa5JgKJInnRdFVqV1J0/view?usp=drivesdk
+[DRY RUN] Atualizaria '[02_2026]solicitação de equipamento_Creche Municipal Lucia Maria Pereira Vidal' (ID: b36aaa15-4ede-43c0-b1e8-9fdd00a97acc) -> https://drive.google.com/file/d/1rQ7ZftSvFy7kbmuplHef-zffqu_Dk2te/view?usp=drivesdk
+[DRY RUN] Atualizaria '[01_2026]solicitação de equipamento_Creche Municipal Célia Pereira Coutinho' (ID: 31a73def-1b65-4288-964f-8efb5d52bc87) -> https://drive.google.com/file/d/1IOtiuegid1Jq-JfOT1cIqyxtI4SYfD3J/view?usp=drivesdk
+
+--- Resumo Final ---
+Matches encontrados: 39
+Updates realizados: [Modo de Teste]
+-------------------
