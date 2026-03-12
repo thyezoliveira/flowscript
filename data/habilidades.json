@@ -1,0 +1,248 @@
+{
+  "habilidades_gerais": [
+    {
+      "nome": "Agilidade Heróica",
+      "tipo": "Suporte",
+      "categoria": "Característica",
+      "requisitos": "Nível 5",
+      "descricao": "O personagem possui uma agilidade e flexibilidade que já lhe salvaram em muitas ocasiões. Concede Agilidade +1."
+    },
+    {
+      "nome": "Atletismo",
+      "tipo": "Suporte",
+      "categoria": "Técnica",
+      "requisitos": "Nenhuma",
+      "descricao": "O personagem treinou exercícios físicos exaustivamente. Recebe +2 em testes para correr, escalar, nadar, se equilibrar, prender o fôlego ou qualquer atividade que exija força física e coordenação motora. O bônus se aplica para evitar ser derrubado."
+    },
+    {
+      "nome": "Aura da Guerra",
+      "tipo": "Suporte",
+      "categoria": "Padrão",
+      "requisitos": "Dogma: Discípulo da Guerra",
+      "descricao": "Abençoado por Hadorn, o personagem e aliados a uma distância em metros igual à sua Determinação recebem +1 em rolagens de ataque e para conjurar magias de dano, desde que haja pelo menos dois aliados e dois inimigos no combate."
+    },
+    {
+      "nome": "Aura de Paz",
+      "tipo": "Suporte",
+      "categoria": "Padrão",
+      "requisitos": "Dogma: Discípulo da Paz",
+      "descricao": "Emana uma aura que faz criaturas a uma distância igual à sua Determinação resistirem à violência. Para causar dano, a criatura deve vencer um teste de Vontade contra a Determinação do personagem. Não afeta mortos-vivos, demônios ou construtos."
+    },
+    {
+      "nome": "Celeridade",
+      "tipo": "Suporte",
+      "categoria": "Característica",
+      "requisitos": "Raças: Elfo, Faen, Levent, Metadílio ou Tailox",
+      "descricao": "O personagem é mais veloz que a média. Concede Agilidade +1 e aumenta em +1 qualquer bônus de Esquiva proveniente de outras habilidades."
+    },
+    {
+      "nome": "Chamas de Hou",
+      "tipo": "Suporte",
+      "categoria": "Padrão",
+      "requisitos": "Dogma: Discípulo da Forja",
+      "descricao": "As chamas divinas aumentam o dano do personagem. Adiciona o valor de Vontade ao dano de qualquer habilidade de Fogo ou magia que cause dano ou perda de vida."
+    },
+    {
+      "nome": "Conhecimento Regional [Tebryn]",
+      "tipo": "Suporte",
+      "categoria": "Padrão",
+      "requisitos": "Todas as raças exceto Hamelins",
+      "descricao": "Conhecimento profundo sobre a história, geografia e folclore de Tebryn. Rola +1d6 em testes sobre o reino e conhece nomes de personalidades importantes."
+    },
+    {
+      "nome": "Dogma: Discípulo da Vida",
+      "tipo": "Suporte",
+      "categoria": "Padrão",
+      "requisitos": "Acesso a Habilidade Dogma",
+      "descricao": "Devoto de Denalla. O personagem não pode matar criaturas vivas. Concede Vontade +1. Se violar o voto, perde a habilidade permanentemente. Concede o Missal da Paz como Arma dos Deuses."
+    },
+    {
+      "nome": "Dogma: Discípulo do Destino",
+      "tipo": "Suporte",
+      "categoria": "Padrão",
+      "requisitos": "Acesso a Habilidade Dogma",
+      "descricao": "Devoto de Ran. Não pode aceitar previsões do futuro. Sempre que rolar um 6, pode rolar novamente um dado que não seja 6 ou 1. Se rolar muitos 1s e apenas um não-1, o não-1 vira 1. Concede o Arpão das Marés como Arma dos Deuses."
+    },
+    {
+      "nome": "Elo Natural",
+      "tipo": "Suporte",
+      "categoria": "Característica",
+      "requisitos": "Dogma: Discípulo da Natureza",
+      "descricao": "Recebe +1 em todas as rolagens referentes a criaturas naturais (ataques, social, rastreio). Habilidades de Companheiro Animal passam a ser consideradas de Classe."
+    },
+    {
+      "nome": "Elo Vital",
+      "tipo": "Suporte",
+      "categoria": "Característica",
+      "requisitos": "Dogma: Discípulo da Vida",
+      "descricao": "O personagem possui forte ligação com a vida. Recebe +2 em testes com kit de cura ou conjurando magias que curem PV. Não afeta construtos, espíritos ou mortos-vivos."
+    },
+    {
+      "nome": "Força Heróica",
+      "tipo": "Suporte",
+      "categoria": "Característica",
+      "requisitos": "Nível 5",
+      "descricao": "Possui força e resistência forjadas em batalha. Concede Força +1."
+    },
+    {
+      "nome": "Força Interior",
+      "tipo": "Ação",
+      "categoria": "Característica",
+      "requisitos": "Vontade 4 ou mais",
+      "mana": 5,
+      "descricao": "O personagem usa sua determinação para se manter de pé. Recupera 5 Pontos de Vida."
+    },
+    {
+      "nome": "Fúria de Batalha",
+      "tipo": "Reação",
+      "categoria": "Técnica",
+      "requisitos": "Todas as raças exceto Aesires",
+      "mana": 30,
+      "descricao": "Ativada ao sofrer pelo menos 1 ponto de dano. Concede Força +2 e imunidade a Medo até o fim do combate ou até ficar dois turnos sem atacar."
+    },
+    {
+      "nome": "Gigantismo",
+      "tipo": "Suporte",
+      "categoria": "Característica",
+      "requisitos": "Todas as raças exceto Anão e Metadílio; Apenas na criação",
+      "descricao": "O personagem é mais alto que the normal. +10 PV, +1 Deslocamento, pode usar armas de duas mãos com uma só (exceto haste). Defesa Básica cai para 4 e é inapto em Furtividade."
+    },
+    {
+      "nome": "Inteligência Heroica",
+      "tipo": "Suporte",
+      "categoria": "Característica",
+      "requisitos": "Nível 5",
+      "descricao": "Percepção e raciocínio extremamente afiados. Concede Inteligência +1."
+    },
+    {
+      "nome": "Intuição",
+      "tipo": "Suporte",
+      "categoria": "Característica",
+      "requisitos": "Todas as raças exceto Astérios",
+      "descricao": "Instinto afiado. Usa Vontade em vez de Agilidade para calcular Iniciativa e Esquiva Básica. Recebe +2 em testes de Iniciativa."
+    },
+    {
+      "nome": "Marca da Justiça",
+      "tipo": "Ação",
+      "categoria": "Magia",
+      "requisitos": "Dogma: Discípulo da Justiça",
+      "mana": 20,
+      "dificuldade": 9,
+      "descricao": "Desenha um Selo Místico no alvo. Se ele cometer um ato injusto, sofrerá dores terríveis (teste de Vontade ou cai inconsciente; se resistir, fica Atordoado)."
+    },
+    {
+      "nome": "Marca da Ordem",
+      "tipo": "Ação",
+      "categoria": "Magia",
+      "requisitos": "Dogma: Discípulo da Justiça",
+      "mana": 20,
+      "descricao": "O alvo sofre dor se se afastar do conjurador além de sua Vontade em metros (teste de Vontade ou cai inconsciente; se resistir, fica Enregelado)."
+    },
+    {
+      "nome": "Marca da Verdade",
+      "tipo": "Ação",
+      "categoria": "Magia",
+      "requisitos": "Dogma: Discípulo da Sabedoria",
+      "mana": 10,
+      "descricao": "O alvo sente dores se mentir ou omitir. Perde PV igual à Determinação do conjurador por mentira."
+    },
+    {
+      "nome": "Maré de Sorte",
+      "tipo": "Reação",
+      "categoria": "Característica",
+      "requisitos": "Dogma: Discípulo do Destino",
+      "descricao": "Se rolar 2 ou mais dados com o mesmo resultado, pode rolar outro dado (cumulativo). Não funciona se todos os dados forem 1."
+    },
+    {
+      "nome": "Mimetismo Social",
+      "tipo": "Suporte",
+      "categoria": "Técnica",
+      "requisitos": "Todas as raças exceto Astério e Tritão",
+      "descricao": "Absorve sotaques e mananeirismos. Pode imitar qualquer sotaque de idiomas conhecidos e recebe +2 em testes sociais com nativos se falar a língua deles."
+    },
+    {
+      "nome": "Nanismo",
+      "tipo": "Suporte",
+      "categoria": "Característica",
+      "requisitos": "Todas as raças exceto Metadílios; Apenas na criação",
+      "descricao": "O personagem mede entre 1m e 1,2m. Rola +1d6 em Furtividade e sua Defesa Básica é 6. Armas de duas mãos são inutilizáveis e armas de FN 5+ exigem as duas mãos."
+    },
+    {
+      "nome": "Nervos de Aço",
+      "tipo": "Suporte",
+      "categoria": "Característica",
+      "requisitos": "Nível 5",
+      "descricao": "Autocontrole invejável. Concede +20 Pontos de Mana."
+    },
+    {
+      "nome": "O Tomo das Muitas Línguas",
+      "tipo": "Ação",
+      "categoria": "Magia",
+      "requisitos": "Dogma: Discípulo do Conhecimento",
+      "mana": 10,
+      "dificuldade": 9,
+      "descricao": "Permite ler qualquer escrita enquanto concentrado. Se o texto for uma Magia, pode conjurá-la como se fosse sua por um número de horas igual à Vontade."
+    },
+    {
+      "nome": "Quebrar os Grilhões",
+      "tipo": "Ação",
+      "categoria": "Magia",
+      "requisitos": "Dogma: Discípulo da Liberdade",
+      "mana": 15,
+      "dificuldade": 12,
+      "descricao": "Liberta alvo de amarras físicas ou mágicas. Remove as condições: Amedrontado, Atordoado, Cego, Distraído, Enregelado, Indefeso e Paralisado."
+    },
+    {
+      "nome": "Recursos",
+      "tipo": "Padrão",
+      "categoria": "Especial",
+      "requisitos": "Todas as raças exceto Hamelins; Apenas na criação",
+      "descricao": "O personagem vem de família rica ou possui um negócio. Começa com o dobro das moedas iniciais."
+    },
+    {
+      "nome": "Sentidos Apurados",
+      "tipo": "Suporte",
+      "categoria": "Característica",
+      "requisitos": "Todas as raças exceto Mahoks",
+      "descricao": "Recebe +2 em testes de perceber, procurar, observar, ouvir e em testes de Iniciativa."
+    },
+    {
+      "nome": "Teurgia",
+      "tipo": "Suporte",
+      "categoria": "Técnica",
+      "requisitos": "Saber falar Arkadis, Ctónico, Draen, Quoratus ou Track’kar’a",
+      "descricao": "Usa a voz como foco. Se pronunciar o idioma adequado à sua magia, recebe +2 no teste de conjuração. Se estiver calado, sofre redutor de -2."
+    },
+    {
+      "nome": "Vontade de Ferro",
+      "tipo": "Suporte",
+      "categoria": "Característica",
+      "requisitos": "Nível 5",
+      "descricao": "Difícil de ser derrubado. Concede +20 Pontos de Vida."
+    },
+    {
+      "nome": "Vontade Heróica",
+      "tipo": "Suporte",
+      "categoria": "Característica",
+      "requisitos": "Nível 5",
+      "descricao": "Determinação inabalável. Concede Vontade +1."
+    }
+  ],
+  "notas_regras_detalhadas": {
+    "aquisicao_inicial": "No Passo 3 da criação de personagem, o jogador escolhe 3 habilidades iniciais. Estas podem ser selecionadas livremente das listas de sua Raça, de sua Classe ou da lista de Habilidades Gerais, desde que preenchidos os requisitos [1, 2].",
+    "evolucao": "O personagem recebe 1 habilidade nova a cada nível adquirido. Novamente, a escolha pode transitar entre as listas de Raça, Classe ou Gerais [3].",
+    "classificacao_niveis": "Habilidades são divididas em Básicas (qualquer nível), Avançadas ou Heróicas (exigem Nível 5) e Finais (exclusivas de Classe, nível 10) [4].",
+    "acumulo_de_bonus": "Bônus de habilidades diferentes se acumulam normalmente. No entanto, habilidades com o mesmo nome seguidas de número (ex: Grito de Guerra 1 e 2) não acumulam; considera-se apenas o bônus mais alto [5, 6].",
+    "tipos_de_habilidade": {
+      "acao": "Requer uma ação padrão para ser ativada [6].",
+      "reacao": "Acionada por um evento específico, mesmo fora do turno do personagem. Requer anúncio do jogador e só pode ser usada uma vez por gatilho [7].",
+      "suporte": "Efeito passivo e permanente, sempre ativo [8]."
+    },
+    "categorias_especiais": {
+      "caracteristica": "Inatas ao personagem, físicas ou mentais [8].",
+      "magia": "Exigem que o personagem seja um conjurador para desenhar Runas ou Selos [8].",
+      "tecnica": "Aprendidas através de treino formal ou estudo prático [9].",
+      "padrao": "Habilidades que não se encaixam nas categorias anteriores [9]."
+    }
+  }
+}

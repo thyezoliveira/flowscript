@@ -1,0 +1,317 @@
+{
+  "races": [
+    {
+      "nome": "Aesires",
+      "atributos_iniciais": { "Força": 4, "Agilidade": 2, "Inteligência": 3, "Vontade": 3 },
+      "habilidade_automatica": "Vigor Nórdico",
+      "descricao_habilidade": "O personagem é resistente a Frio, não sendo afetado por climas gelados nem por efeitos provenientes de danos por Frio, como o enregelamento [1, 2].",
+      "descricao_fisica": "Humanoides altos (1,9 a 2,2 metros) e robustos, pesando entre 100 e 130 quilos. Possuem pele extremamente clara com matiz azulada ou esverdeada e olhos protegidos por uma membrana que reflete a luz, parecendo brancos ou dourados. O corpo tem pelagem rala quase branca [3, 4].",
+      "língua_natal": "Futhark [2]",
+      "nativo_de": "Eishelm [4, 5]"
+    },
+    {
+      "nome": "Anões",
+      "atributos_iniciais": { "Força": 4, "Agilidade": 2, "Inteligência": 3, "Vontade": 3 },
+      "habilidade_automatica": "Coração da Montanha 1",
+      "descricao_habilidade": "Garante imunidade a venenos naturais e mágicos e um bônus de +1d6 em testes para resistir à fadiga, doenças e efeitos físicos. Além disso, a carga é calculada com Força +2 [5, 6].",
+      "descricao_fisica": "Humanoides de composição compacta e vigorosa, medindo entre 1,4 e 1,5 metros. São conhecidos pela pelagem pesada na cabeça e pele de tonalidade parda ou bronzeada. Possuem tônus muscular proeminente com tendência à obesidade [6, 7].",
+      "língua_natal": "Futhark [2]",
+      "nativo_de": "Dagothar [7-9]"
+    },
+    {
+      "nome": "Astérios Parbani (Macho)",
+      "atributos_iniciais": { "Força": 5, "Agilidade": 2, "Inteligência": 2, "Vontade": 3 },
+      "habilidade_automatica": "Chifres Poderosos",
+      "descricao_habilidade": "Permite desferir uma marrada que causa dano de Força +4/Contusão. O alvo deve vencer um confronto de Força ou será derrubado e ficará Atordoado [8].",
+      "descricao_fisica": "Humanoides grandes e fortes (2 a 2,3 metros), com cabeçorras pesadas ornadas de cornos sólidos. Possuem couro acobreado e pelagem marrom grossa e esparsa. Seus pés terminam em cascos fendidos [9, 10].",
+      "língua_natal": "Reo [2, 14]",
+      "nativo_de": "Parband [2, 15, 16]"
+    },
+    {
+      "nome": "Astérios Parbani (Fêmea)",
+      "atributos_iniciais": { "Força": 3, "Agilidade": 2, "Inteligência": 3, "Vontade": 2 },
+      "habilidade_automatica": "Faro",
+      "descricao_habilidade": "Permite rolar 3d6 em testes para perceber, detectar, identificar ou rastrear através do odor, mesmo de forma inconsciente [10, 11].",
+      "descricao_fisica": "Menores que os machos (máximo 1,6 metros), possuem crânio frágil sem cornos. Compartilham o couro acobreado e pés com cascos fendidos [9, 10, 12].",
+      "língua_natal": "Reo [2, 14]",
+      "nativo_de": "Parband [2, 15, 16]"
+    },
+    {
+      "nome": "Centauros",
+      "atributos_iniciais": { "Força": 4, "Agilidade": 2, "Inteligência": 3, "Vontade": 3 },
+      "habilidade_automatica": "Corpo Equino",
+      "descricao_habilidade": "A carga é calculada com o dobro da Força e o deslocamento com o dobro da Agilidade. Recebem +1d6 em testes de correr, saltar ou evitar ser derrubado. Seus cascos causam Força +2/Contusão [13].",
+      "descricao_fisica": "Esfinges com torso humanoide e corpo equino, medindo entre 2 e 2,4 metros de altura e comprimento. Possuem quatro pernas terminadas em cascos e uma cauda curta [14, 15].",
+      "língua_natal": "Silvestre [2, 22]",
+      "nativo_de": "Clareiras em fronteiras de florestas (Cassiopéia) [2, 23]"
+    },
+    {
+      "nome": "Elfos",
+      "atributos_iniciais": { "Força": 2, "Agilidade": 4, "Inteligência": 3, "Vontade": 3 },
+      "habilidade_automatica": "Benção de Lathellanis",
+      "descricao_habilidade": "Imunidade a doenças (naturais ou mágicas), dreno de energia e envelhecimento. Rola +1d6 em testes de Inteligência para perceber e rastrear alvos [16].",
+      "descricao_fisica": "Humanoides de estatura média e corpo esbelto. Possuem traços delicados, orelhas levemente pontudas e ausência de barba. Não sofrem alterações físicas pelo envelhecimento [17-19].",
+      "língua_natal": "Caint [2, 26]",
+      "nativo_de": "Londérien [24, 27]"
+    },
+    {
+      "nome": "Faens",
+      "atributos_iniciais": { "Força": 2, "Agilidade": 4, "Inteligência": 3, "Vontade": 2 },
+      "habilidade_automatica": "Constituição Feérica",
+      "descricao_habilidade": "Possuem asas que permitem voar com o dobro da movimentação normal. Podem parar no ar, mas não planar. O voo produz um zumbido audível que impede a furtividade [20, 21].",
+      "descricao_fisica": "Pequenos (1,3 a 1,5 metros) e leves, com asas semitransparentes e antenas na testa. A pele é róseo-amarelada e os cabelos finos podem ter cores exóticas como azul ou lilás [22, 23].",
+      "língua_natal": "Silvestre [2, 22]",
+      "nativo_de": "Florestas (Antigos ou Vale das Orquídeas) [2, 30]"
+    },
+    {
+      "nome": "Faunos",
+      "atributos_iniciais": { "Força": 3, "Agilidade": 3, "Inteligência": 3, "Vontade": 3 },
+      "habilidade_automatica": "Patas com Cascos",
+      "descricao_habilidade": "Rola +1d6 em testes de correr, saltar ou desviar de obstáculos. O deslocamento aumenta em 1 e os cascos causam Força +2/Contusão em ataques desarmados [24].",
+      "descricao_fisica": "Humanoides com pernas longas e musculosas e pés digitígrados com cascos. Possuem chifres queratinosos na cabeça e pelagem fina cobrindo quase todo o corpo [25-27].",
+      "língua_natal": "Silvestre (Nheengatu) [2, 22]",
+      "nativo_de": "Londérien (origem) ou florestas de Tebryn [2, 34]"
+    },
+    {
+      "nome": "Firas",
+      "atributos_iniciais": { "Força": 3, "Agilidade": 3, "Inteligência": 3, "Vontade": 3 },
+      "habilidade_automatica": "Habitante do Deserto",
+      "descricao_habilidade": "O personagem é resistente a Fogo, pode passar 5 dias sem ingerir água e não é afetado por climas áridos ou extremamente quentes [28].",
+      "descricao_fisica": "Humanoides de pele escura (cobre fosco ou marrom-oliva) e olhos brancos ou amarelados luminescentes sem íris. Possuem pelagem grossa e negra, mais abundante no rosto dos machos [29].",
+      "língua_natal": "Camaka [2, 37]",
+      "nativo_de": "Parband (Planalto do Leste) ou Ofidien [2, 38]"
+    },
+    {
+      "nome": "Humanos",
+      "atributos_iniciais": { "Força": 3, "Agilidade": 3, "Inteligência": 3, "Vontade": 3 },
+      "habilidade_automatica": "Adaptabilidade",
+      "descricao_habilidade": "Concede um bônus de +1 em qualquer atributo à escolha do jogador [30].",
+      "descricao_fisica": "Raça mais numerosa e variada (1,5 a 1,9 metros). A pele varia do rosado ao negro, com olhos geralmente castanhos, verdes ou azuis e pelagem rala [31, 32].",
+      "língua_natal": "Burguês Tebryniano [2, 17]",
+      "nativo_de": "Tebryn [2, 41]"
+    },
+    {
+      "nome": "Jubans",
+      "atributos_iniciais": { "Força": 4, "Agilidade": 2, "Inteligência": 3, "Vontade": 4 },
+      "habilidade_automatica": "Corpo Pesado",
+      "descricao_habilidade": "Rola +1d6 em testes para não ser derrubado e realizar encontrões. Inapto em natação, escalada e salto. Exige ação de rodada completa para se levantar [33].",
+      "descricao_fisica": "Humanoides com características felinas, medindo entre 1,8 e 2 metros. Possuem garras, presas, cauda longa e pelagem que varia do dourado ao marrom escuro, com juba nos machos [34, 35].",
+      "língua_natal": "L’ányn [2, 45]",
+      "nativo_de": "Gaian [2, 44]"
+    },
+    {
+      "nome": "Levent",
+      "atributos_iniciais": { "Força": 2, "Agilidade": 3, "Inteligência": 3, "Vontade": 3 },
+      "habilidade_automatica": "Asas Pesadas",
+      "descricao_habilidade": "Possuem grandes asas e podem voar, precisando de impulso antes de alçar voo. Podem planar, mas não parar no ar; o deslocamento em voo é o dobro do normal [36].",
+      "descricao_fisica": "Humanoides alados um pouco menores que humanos (1,5 a 1,6 metros). Têm traços finos, orelhas pontudas, olhos claros e penugem que recobre parte da cabeça e ombros [37, 38].",
+      "língua_natal": "Samyia [2, 49]",
+      "nativo_de": "Arquipélago das Três Irmãs [2, 50, 51]"
+    },
+    {
+      "nome": "Mahoks",
+      "atributos_iniciais": { "Força": 5, "Agilidade": 2, "Inteligência": 2, "Vontade": 3 },
+      "habilidade_automatica": "Pele de Pedra",
+      "descricao_habilidade": "Pele composta por placas rochosas que conferem Defesa +4 (Armadura Pesada) e +1d6 para evitar ser derrubado. Inapto em testes de agilidade e incapaz de nadar ou sentir o tato [39].",
+      "descricao_fisica": "Humanoides sólidos e imensos (2,5 metros e 300 quilos). A pele é formada por placas de rocha granítica, mármore ou alabastro. Possuem dedos unidos nos pés e sentidos precários [40, 41].",
+      "língua_natal": "Triet [2, 54]",
+      "nativo_de": "Picos elevados (Cromlechs) em Cassiopéia [2, 55]"
+    },
+    {
+      "nome": "Metadílios",
+      "atributos_iniciais": { "Força": 2, "Agilidade": 4, "Inteligência": 3, "Vontade": 3 },
+      "habilidade_automatica": "Tamanho Pequeno",
+      "descricao_habilidade": "Rola +1d6 em testes de Furtividade e possui Defesa Básica 6. Armas de duas mãos são inutilizáveis e armas de FN 5 ou mais exigem ambas as mãos [42].",
+      "descricao_fisica": "Humanoides de pequena estatura (1 a 1,2 metros) com rostos que lembram humanos, mas maxilares pequenos e orelhas pontudas. Pele rosada e pelagem castanha ou grisalha [43, 44].",
+      "língua_natal": "Burguês Brynês [2, 17]",
+      "nativo_de": "Bryne [2, 59, 60]"
+    },
+    {
+      "nome": "Tailox",
+      "atributos_iniciais": { "Força": 2, "Agilidade": 4, "Inteligência": 3, "Vontade": 3 },
+      "habilidade_automatica": "Pernas Vulpinas",
+      "descricao_habilidade": "Pernas flexíveis que garantem +1d6 em testes para saltar, correr e mover-se em silêncio. Deslocamento aumentado em 1 e distância de salto em 1 metro [45].",
+      "descricao_fisica": "Humanoides de pequena estatura (1,4 a 1,6 metros) com traços de raposa, incluindo focinho fino, orelhas grandes e cauda peluda. A pelagem é geralmente castanha ou ruiva [46, 47].",
+      "língua_natal": "L’ányn [2, 45]",
+      "nativo_de": "Gaian [2, 69]"
+    },
+    {
+      "nome": "Arkanitas (Cultura)",
+      "língua_natal": "Burguês Arkanita [2, 17]",
+      "nativo_de": "Arkânia [17, 18]",
+      "descricao_fisica": "Cultura composta majoritariamente por humanos, astérios e orcs sob o domínio de dragões [18, 19]."
+    },
+    {
+      "nome": "Naga",
+      "habilidade_automatica": "Saúde Reptiliana",
+      "descricao_habilidade": "Possuem bônus em testes físicos e resistência natural a venenos [2, 61].",
+      "descricao_fisica": "Humanoides com tronco humanoide e a parte inferior de serpente [62].",
+      "língua_natal": "Asá-avája [2, 63]",
+      "nativo_de": "Ofidien [2, 63]"
+    },
+    {
+      "nome": "Orcs",
+      "habilidade_automatica": "Grito de Guerra",
+      "descricao_habilidade": "Podem motivar aliados ou intimidar inimigos através de brados ferozes [2, 64].",
+      "descricao_fisica": "Humanoides robustos de aparência bruta, adaptados à sobrevivência severa [64].",
+      "língua_natal": "Ravorka [2, 65]",
+      "nativo_de": "Terras Secas [2, 66]"
+    },
+    {
+      "nome": "Grotons / Tritões",
+      "habilidade_automatica": "Criatura Aquática",
+      "descricao_habilidade": "Capacidade de respirar debaixo d'água e perícia automática em natação [70].",
+      "descricao_fisica": "Povos submarinos com adaptações como guelras e membranas interdigitais [71, 72].",
+      "língua_natal": "Vodeni [2, 72]",
+      "nativo_de": "Oceanos e comunidades submersas [2, 72, 73]"
+    }
+  ],
+  "classes": [
+    {
+      "nome": "Bardo",
+      "bonus_atributos": { "Agilidade": 1, "Vontade": 1 },
+      "habilidade_automatica": "Poesia dos Bardos",
+      "descricao_habilidade": "O personagem conhece muitas histórias e lendas, podendo rolar +1d6 em testes referentes a qualquer tipo de conhecimento (exceto conhecimentos muito técnicos ou perdidos) [48]."
+    },
+    {
+      "nome": "Druida",
+      "bonus_atributos": { "Inteligência": 1, "Vontade": 1 },
+      "habilidade_automatica": "Conhecimento Místico",
+      "descricao_habilidade": "Permite ler tomos mágicos e desenhar Selos Místicos. O Druida pode entrar em transe meditativo para recuperar Mana igual à sua Vontade a cada 10 minutos [49]."
+    },
+    {
+      "nome": "Espadachim",
+      "bonus_atributos": { "Força": 1, "Agilidade": 1 },
+      "habilidade_automatica": "Mestre de Armas 1",
+      "descricao_habilidade": "O combatente é extremamente eficiente com armas brancas, adicionando +3 ao dano de qualquer ataque corporal bem sucedido [50]."
+    },
+    {
+      "nome": "Feiticeiro",
+      "bonus_atributos": { "Inteligência": 1, "Vontade": 1 },
+      "habilidade_automatica": "Conhecimento Arcano",
+      "descricao_habilidade": "Permite ler tomos mágicos e desenhar Runas Arcanas. O Feiticeiro pode sacrificar Pontos de Vida para pagar o custo de Mana de magias (2 PV = 1 PM) [51]."
+    },
+    {
+      "nome": "Guerreiro",
+      "bonus_atributos": { "Força": 1, "Agilidade": 1 },
+      "habilidade_automatica": "Mestre de Armas 1",
+      "descricao_habilidade": "Adiciona +3 ao dano de ataques corporais bem sucedidos, refletindo a perícia no uso de armas brancas [52]."
+    },
+    {
+      "nome": "Ladino",
+      "bonus_atributos": { "Agilidade": 1, "Inteligência": 1 },
+      "habilidade_automatica": "Gatuno",
+      "descricao_habilidade": "O personagem nunca é considerado inapto ao furtar bolsos ou arrombar fechaduras (com kit). Rola +1d6 para escalar, se esconder e passar despercebido [53]."
+    },
+    {
+      "nome": "Paladino",
+      "bonus_atributos": { "Força": 1, "Vontade": 1 },
+      "habilidade_automatica": "Mestre de Armas 1",
+      "descricao_habilidade": "O Paladino soma +3 ao dano de seus ataques corporais bem sucedidos devido ao seu treinamento marcial [54]."
+    },
+    {
+      "nome": "Patrulheiro",
+      "bonus_atributos": { "Agilidade": 1, "Inteligência": 1 },
+      "habilidade_automatica": "Arqueria",
+      "descricao_habilidade": "Garante +2 em ataques à distância e em testes com arcos, bestas e fundas. O personagem sabe consertar essas armas e fabricar sua munição [55]."
+    },
+    {
+      "nome": "Rúnico",
+      "bonus_atributos": { "Força": 1, "Inteligência": 1 },
+      "habilidade_automatica": "Conhecimento Arcano",
+      "descricao_habilidade": "Permite o uso de tomos e desenho de Runas Arcanas. Pode converter 2 PV em 1 PM para conjurar magias [56]."
+    },
+    {
+      "nome": "Sacerdote",
+      "bonus_atributos": { "Inteligência": 1, "Vontade": 1 },
+      "habilidade_automatica": "Conhecimento Místico",
+      "descricao_habilidade": "Permite ler tomos e desenhar Selos Místicos. Através da meditação, recupera Mana igual à sua Vontade a cada 10 minutos [57]."
+    },
+    {
+      "nome": "Senescal",
+      "bonus_atributos": { "Inteligência": 1, "Vontade": 1 },
+      "habilidade_automatica": "Posição Distinta",
+      "descricao_habilidade": "Garante alta estima social e acesso a círculos nobres. O personagem começa com uma vestimenta de cargo, distintivo e um item de qualidade superior gratuito [58]."
+    },
+    {
+      "nome": "Xamã",
+      "bonus_atributos": { "Força": 1, "Vontade": 1 },
+      "habilidade_automatica": "Guia Espiritual",
+      "descricao_habilidade": "O personagem possui um guia (animal ou ancestral) que o alerta contra perigos e concede um bônus de +2 em testes de Iniciativa [59]."
+    }
+  ],
+  "caminhos_avancados": [
+    {
+      "nome": "Alquimista",
+      "requisitos": "Inteligência 5, Habilidade Herbalismo",
+      "habilidade_automatica": "Alquimia Básica",
+      "descricao_habilidade": "Apto para processar matérias-primas minerais e animais. Recebe +2 em testes para encontrar jazidas e extrair material, além de identificar poções pelo cheiro ou visão [60]."
+    },
+    {
+      "nome": "Arqueiro",
+      "requisitos": "Inteligência 4, Força 4, Habilidade Sentidos Apurados",
+      "habilidade_automatica": "Arqueria",
+      "descricao_habilidade": "Concede +2 em ataques à distância e em testes envolvendo armas de disparo, além de permitir o conserto de armas e fabricação de munição [61]."
+    },
+    {
+      "nome": "Argênteo",
+      "requisitos": "Inteligência 5, Habilidade Teleporte 1",
+      "habilidade_automatica": "Aporte",
+      "descricao_habilidade": "Dificuldade de magias de locomoção (como Telecinese) reduzida em 2 e custo em 5 Mana. Dificuldade para o alvo resistir a essas magias aumentada em 2 [62]."
+    },
+    {
+      "nome": "Artífice",
+      "requisitos": "Inteligência 5, Habilidade Conhecimento Arcano",
+      "habilidade_automatica": "Encantar Talismã",
+      "descricao_habilidade": "Permite armazenar uma magia em um item para uso posterior. O custo de Mana para o encantamento fica 'preso' e não pode ser recuperado enquanto o talismã estiver ativo [63, 64]."
+    },
+    {
+      "nome": "Cruzado",
+      "requisitos": "Vontade 4, Habilidade Dogma",
+      "habilidade_automatica": "Força Divina",
+      "descricao_habilidade": "O personagem soma seu valor de Vontade ao dano de qualquer ataque corporal bem sucedido (exceto contra criaturas que possuam Dogma) [65]."
+    },
+    {
+      "nome": "Domador",
+      "requisitos": "Vontade 5, Habilidade Benção de Ellenis",
+      "habilidade_automatica": "Companheiro Animal 1",
+      "descricao_habilidade": "Cria um vínculo de fidelidade com um animal (Besta), que passa a ter temperamento Protetor após um teste bem-sucedido de Vontade [66, 67]."
+    },
+    {
+      "nome": "Estrige",
+      "requisitos": "Inteligência 4, Ter destruído criatura sobrenatural",
+      "habilidade_automatica": "Caça Sobrenatural",
+      "descricao_habilidade": "Garante +2 em todas as rolagens e +3 de dano em ataques contra criaturas Amaldiçoadas, Demônios, Espíritos e Mortos-vivos [68]."
+    },
+    {
+      "nome": "Ilusionista",
+      "requisitos": "Inteligência 5, Estudo de Ilusões",
+      "habilidade_automatica": "Ilusão 1",
+      "descricao_habilidade": "Cria uma ilusão visual do tamanho de uma pessoa ou baú grande, durando 30 minutos ou até o conjurador perder contato visual [69]."
+    },
+    {
+      "nome": "Invocador",
+      "requisitos": "Vontade 6, Habilidade Detectar Magia",
+      "habilidade_automatica": "Invocar Familiar",
+      "descricao_habilidade": "Conjura um golem ou elemental pequeno ligado a uma gema preciosa (400 moedas+). O familiar é permanente enquanto a gema estiver intacta [70]."
+    },
+    {
+      "nome": "Lanceiro",
+      "requisitos": "Força 3, Habilidade Sem Escapatória",
+      "habilidade_automatica": "Manter a Linha",
+      "descricao_habilidade": "Com uma arma de haste, permite realizar um ataque corporal extra contra um oponente que tente se aproximar da distância de haste para a distância corpo-a-corpo [71]."
+    },
+    {
+      "nome": "Oráculo",
+      "requisitos": "Vontade 6, Habilidade Conhecimento Místico",
+      "habilidade_automatica": "Clarividência",
+      "descricao_habilidade": "Permite ver e ouvir o que ocorre ao redor de um Selo Místico próprio, exigindo concentração constante para manter o efeito [72, 73]."
+    },
+    {
+      "nome": "Tohunga",
+      "requisitos": "Vontade 3, Antecedente Artesão [Arte]",
+      "habilidade_automatica": "Primeira Marca",
+      "descricao_habilidade": "Uma tatuagem pessoal que concede +10 PV ou +10 PM permanentes. Além disso, ataques desarmados são considerados marcados com Runa Pessoal [74]."
+    }
+  ]
+}

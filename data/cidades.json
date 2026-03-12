@@ -1,0 +1,133 @@
+{
+  "cidades_e_metropoles": [
+    {
+      "nome": "Tebrynia",
+      "status": "Capital do Reino",
+      "localizacao": "Condado de Strauss, no pé da Cordilheira dos Cristais",
+      "populacao": "198.000 habitantes",
+      "races_predominantes": "Humanos (70%), Anões (20%), Elfos (8%)",
+      "governante": "Rei Rob van Strauss",
+      "tipo_de_governo": "Monarquia com Meritocracia Titular",
+      "linguagem": "Burguês Tebryniano",
+      "comercio": "Principal centro comercial; armas e armaduras (Bairro das Espadas), mercadorias diversas (Lomba do Mercado)",
+      "pontos_de_interesse": "Castelo Real, Senado, Biblioteca Real, Praça dos Deuses e o Submundo (galerias subterrâneas criminosas)"
+    },
+    {
+      "nome": "Ambrook",
+      "status": "Metrópole",
+      "localizacao": "Floresta dos Antigos",
+      "populacao": "83.975 habitantes",
+      "races_predominantes": "Elfos (45%), Humanos (30%), Faens (10%), Faunos (8%)",
+      "governante": "Lorde Narat Ambrook (Conde)",
+      "tipo_de_governo": "Hierarquia Militar Élfica subordinada à coroa",
+      "linguagem": "Caint (Élfico) e Silvestre",
+      "comercio": "Madeira de lei, arcos, flechas e serviços de patrulheiros",
+      "pontos_de_interesse": "Ruínas do antigo reino élfico, quartéis de patrulheiros de elite"
+    },
+    {
+      "nome": "Stord",
+      "status": "Metrópole / Fortaleza Subterrânea",
+      "localizacao": "Condado das Montanhas (interior da Cordilheira dos Cristais)",
+      "populacao": "50.500 habitantes",
+      "races_predominantes": "Anões (40%), Humanos (35%), Mahoks (15%)",
+      "governante": "Conde Fingal Mata-Dragão",
+      "tipo_de_governo": "Conselho de Cadeiras (Cem Clãs influenciado por Dagothar)",
+      "linguagem": "Futhark (Anão)",
+      "comercio": "Mineração de metais (aço), lapidação de gemas preciosas e cunhagem de moedas de ouro e prata",
+      "pontos_de_interesse": "Vastas galerias subterrâneas, forjas colossais e a Guarda das Fronteiras Rochosas"
+    },
+    {
+      "nome": "Ektória",
+      "status": "Metrópole / Principal Porto",
+      "localizacao": "Condado de Gardóvia, costa leste",
+      "populacao": "44.500 habitantes",
+      "races_predominantes": "Humanos (70%), Anões (25%)",
+      "governante": "Conde Rubert Esterlin II",
+      "tipo_de_governo": "Feudalismo Titular (Família Esterlin)",
+      "linguagem": "Burguês",
+      "comercio": "Rotas navais com Dagothar e Londérien, metalurgia pesada (Hick Forja-Fria)",
+      "pontos_de_interesse": "Praça das Espadas, Templo de Hadorn (Sede da Hoste de Hadorn), Estátua de Ektor Humelin"
+    },
+    {
+      "nome": "Miralda",
+      "status": "Metrópole Agrícola",
+      "localizacao": "Condado de Miralda, margens do lago Espelho de Ellenis",
+      "populacao": "25.300 habitantes",
+      "races_predominantes": "Humanos (65%), Elfos (20%), Metadílios (10%)",
+      "governante": "Conde Fianis Haigh",
+      "tipo_de_governo": "Regência Druídica",
+      "linguagem": "Burguês e Caint",
+      "comercio": "Maior centro de abastecimento de alimentos; grãos, carne, laticínios, vinhos e hidroméis",
+      "pontos_de_interesse": "Mercado de Alimentos, fazendas experimentais de vinhos (Corvos Negros)"
+    },
+    {
+      "nome": "Porto da Tartaruga",
+      "status": "Metrópole",
+      "localizacao": "Condado de Faendul, foz do Rio da Saudade",
+      "populacao": "Entre 20.000 e 30.000 (variável)",
+      "races_predominantes": "Humanos (60%), Aesires (20%)",
+      "governante": "Conde Thornstein 'O Martelo'",
+      "tipo_de_governo": "Administração de 'Mão de Ferro' (Ex-Capitão Pirata)",
+      "linguagem": "Burguês e Futhark (dialeto Aesir)",
+      "comercio": "Rotas fluviais e marítimas, logística de transporte de mercadorias exóticas",
+      "pontos_de_interesse": "Rocha da Tartaruga, Largo dos Pescadores"
+    },
+    {
+      "nome": "Lonjágua",
+      "status": "Cidade",
+      "localizacao": "Condado de Strauss, margem do Lago Distante",
+      "populacao": "3.840 habitantes",
+      "races_predominantes": "Humanos (70%), Elfos (15%), Anões (10%)",
+      "governante": "Barão Luca Balgari",
+      "tipo_de_governo": "Baronato sob efeito de Aura de Paz mágica",
+      "linguagem": "Burguês",
+      "comercio": "Alquimia, poções raras, ervas e cristais mágicos",
+      "pontos_de_interesse": "Santuário de Denalla, Laboratórios Alquímicos (Íris de Maltas)"
+    },
+    {
+      "nome": "Longuespera",
+      "status": "Cidade",
+      "localizacao": "Condado dos Segredos, costa oeste",
+      "populacao": "6.500 habitantes",
+      "races_predominantes": "Humanos (70%), Metadílios (20%)",
+      "governante": "Condessa Ena Longard",
+      "tipo_de_governo": "Condado pacato / Porto Comercial",
+      "linguagem": "Burguês Brynês",
+      "comercio": "Pesca, lã de aríete, música e artes",
+      "pontos_de_interesse": "Forte de Longard, Liceu de Música"
+    },
+    {
+      "nome": "Forjaguardas",
+      "status": "Cidade Industrial",
+      "localizacao": "Condado de Miralda, estrada para Stord",
+      "populacao": "7.500 habitantes",
+      "races_predominantes": "Anões (60%), Humanos (20%), Firas (8%), Mahoks (8%)",
+      "governante": "Baronesa Fraun Aisenfuss",
+      "tipo_de_governo": "Baronato Minerador/Metalúrgico",
+      "linguagem": "Futhark e Burguês",
+      "comercio": "Cunhagem de moedas de cobre, fundição de bronze, fabricação de armas e armaduras da Hoste de Hadorn",
+      "pontos_de_interesse": "Minas de Cobre e Hulha, Taverna do Garimpeiro"
+    },
+    {
+      "nome": "Altéria",
+      "status": "Metrópole de Fronteira",
+      "localizacao": "Condado do Vale, topo da Ravina de Nill",
+      "populacao": "17.800 habitantes",
+      "races_predominantes": "Humanos (65%), Anões (20%)",
+      "governante": "Conde Mikal Chantanter",
+      "tipo_de_governo": "Meritocracia com foco em defesa militar",
+      "linguagem": "Burguês Arkanita e Tebryniano",
+      "comercio": "Serviços de escolta, extração de madeira e pedra",
+      "pontos_de_interesse": "Ravina de Nill, Liceu de Targino, Bairro dos Artesãos"
+    }
+  ],
+  "instituicao_independente": {
+    "nome": "Academia Argêntea",
+    "localizacao": "Ilha da Prata",
+    "populacao": "8.300 (estudantes, professores e suporte)",
+    "governo": "Conselho Argênteo (Reitor Conde Brando Telbar)",
+    "linguagem": "Arkadis (Língua da Magia) e Quoratus",
+    "comercio": "Venda de itens mágicos, tomos e serviços de conjuração",
+    "descricao": "Maior centro de ensino arcano de Tebryn, sediada em ruínas ancestrais bem preservadas."
+  }
+}
